@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For မိန်းမိန်း ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:system-ui,sans-serif;background:linear-gradient(135deg,#ffe1ed,#ffd2e8,#fff0f5);color:#9b315c;text-align:center;overflow-x:hidden}
+main{padding:28px 16px;max-width:650px;margin:auto}
+.heart{font-size:55px;animation:beat 1s infinite}
+.card{background:#ffffffd9;border:1px solid white;border-radius:25px;padding:25px 18px;margin:18px 0;box-shadow:0 10px 30px #d95b8a25}
+h1{font-size:clamp(27px,7vw,40px);margin:12px 0}
+h2{font-size:24px}
+p{font-size:18px;line-height:1.9}
+button{border:0;border-radius:30px;padding:14px 24px;font-size:17px;background:#e84e91;color:white;cursor:pointer}
+#letter{display:none;text-align:left;white-space:pre-line;line-height:2;font-size:17px}
+.small{font-size:14px;color:#c45c83}
+.floating{position:fixed;bottom:-30px;animation:float 7s linear infinite;pointer-events:none}
+@keyframes beat{50%{transform:scale(1.15)}}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<main>
+<div class="heart">💗</div>
+<p>နှစ်သစ်လက်ဆောင်လေး</p>
+<h1>မိန်းမိန်းအတွက် ❤️</h1>
+
+<div class="card">
+<h2>Happy New Year ✨</h2>
+<p>ကိုယ့်ရဲ့နှစ်သစ်တိုင်းမှာ<br>မင်းလေးပဲ ပါဝင်နေစေချင်တယ်။</p>
+<button onclick="openLetter()">💌 ချစ်စာလေးဖွင့်ကြည့်မယ်</button>
+</div>
+
+<div class="card" id="letter">
+<h2>ကိုယ့်ရဲ့မိန်းမိန်းလေးရေ 💕</h2>
+
+နှစ်တွေကုန်သွားပေမဲ့ အချစ်တွေမကုန်သွားခဲ့ဘူး။
+
+အချိန်တွေပြောင်းလဲသွားခဲ့ပေမဲ့ ကိုယ့်ရဲ့နှလုံးသားထဲမှာ မင်းအတွက်နေရာလေးကတော့ ဘယ်တော့မှ မပြောင်းလဲခဲ့ဘူး။
+
+တစ်နှစ်ပြီးတစ်နှစ် ဖြတ်သန်းလာရင်း အဝေးမှာရှိနေရတဲ့နေ့တွေရှိပေမဲ့ မင်းကိုချစ်တဲ့စိတ်ကတော့ အမြဲတမ်း ကိုယ့်အနားမှာပဲ ရှိနေတယ်။
+
+ဒီနှစ်သစ်မှာ မင်းပျော်ရွှင်ဖို့၊ မင်းအပြုံးလေးတွေ မပျောက်သွားဖို့နဲ့ ကိုယ်တို့အချစ်တွေ ပိုခိုင်မြဲလာဖို့ ဆုတောင်းတယ်။
+
+တစ်နေ့နေ့မှာ ဖုန်းမျက်နှာပြင်ကနေမဟုတ်ဘဲ မင်းလက်ကိုကိုင်ပြီး နှစ်သစ်ကို အတူတူကြိုဆိုချင်တယ်။
+
+နှစ်တွေဘယ်လောက်ပဲ ကုန်ဆုံးသွားပါစေ…
+ကိုယ်မင်းကို ချစ်ခဲ့တဲ့အချစ်တွေကတော့ ကုန်ဆုံးသွားမှာမဟုတ်ဘူး။
+
+နောင်လာမယ့်နှစ်တွေတိုင်းမှာလည်း မင်းကိုပဲ ရွေးချယ်နေဦးမှာပါ။
+
+<strong>Happy New Year ပါ မိန်းမိန်းရေ။ ကိုယ်မင်းကို အမြဲချစ်နေမယ်။ ❤️</strong>
+</div>
+
+<p class="small">အဝေးမှာရှိနေပေမဲ့ နှလုံးသားချင်းနီးနေကြတယ် 💞</p>
+</main>
+
+<script>
+function openLetter(){
+document.getElementById('letter').style.display='block';
+document.getElementById('letter').scrollIntoView({behavior:'smooth'});
+}
+
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='floating';
+h.textContent=['💗','💕','💖','🌸'][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(18+Math.random()*20)+'px';
+h.style.animationDuration=(5+Math.random()*4)+'s';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),9000);
+},650);
+</script>
+</body>
+</html>
